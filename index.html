@@ -164,7 +164,7 @@
         </details>
         
         <details id="flujo">
-            <summary class="acordion_2">4. Flujo Magnético, Conductores con Corriente y Ley de Biot-Savart</summary>
+            <summary class="acordion_2">4. Flujo Magnético, Conductores con Corriente</summary>
             
             <p class="acordion_p">
                 El <strong>flujo magnético (&Phi;<sub>B</sub>)</strong> cuantifica el número de líneas de campo magnético que atraviesan un elemento de área <strong>dA</strong> formando un ángulo <strong>&phi;</strong> con la normal a la superficie. Su unidad en el SI es el <strong>Weber (1 Wb = 1 T &middot; m²)</strong>.
@@ -213,7 +213,6 @@
             </div>
         </details>
 
-        <!-- SECCIÓN 5: APLICACIONES Y MOTOR DC -->
         <details id="aplicaciones">
             <summary class="acordion_1">5. Aplicaciones Tecnológicas y Motor de Corriente Directa</summary>
             
@@ -237,6 +236,36 @@
             <div class="caja_actividad">
                 <h3>Actividad Interactiva 5: Partes del Motor DC y Aplicaciones</h3>
                 <iframe style="max-width:100%" src="https://wordwall.net/es/embed/7ded740d5bcf4d05ba9579f2408c6324?themeId=62&templateId=22&fontStackId=0" width="500" height="380" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </details
+            details id="biot_savart">
+            <summary class="acordion_2">6. Ley de Biot-Savart: Cálculo de Campos Magnéticos</summary>
+            
+            <p class="acordion_p">
+                Mientras que las secciones anteriores estudian la fuerza que un campo magnético ejerce sobre cargas y corrientes, la <strong>Ley de Biot-Savart</strong> permite calcular el <strong>campo magnético (dB)</strong> generado en un punto <em>P</em> del espacio por un pequeño elemento de longitud <strong>ds</strong> que transporta una corriente eléctrica estacionaria <strong>I</strong>.
+            </p>
+            <p class="acordion_p">
+                A partir de sus experimentos cuantitativos sobre la fuerza entre corrientes e imanes, Jean-Baptiste Biot y Félix Savart establecieron cuatro propiedades fundamentales para el diferencial de campo magnético <strong>dB</strong>:
+            </p>
+            <ol class="lista_pasos">
+                <li><strong>Dirección perpendicular:</strong> El vector <strong>dB</strong> es perpendicular tanto al elemento de corriente <strong>ds</strong> como al vector unitario <strong>r&#770;</strong> (dirigido desde el elemento conductor hacia el punto <em>P</em>).</li>
+                <li><strong>Ley del inverso del cuadrado:</strong> Su magnitud es inversamente proporcional al cuadrado de la distancia (<strong>1 / r²</strong>) entre el elemento de corriente y el punto <em>P</em>.</li>
+                <li><strong>Proporcionalidad directa:</strong> Es directamente proporcional a la intensidad de corriente <strong>I</strong> y a la longitud diferencial <strong>ds</strong>.</li>
+                <li><strong>Dependencia angular:</strong> Es proporcional a <strong>sen(&theta;)</strong>, donde <strong>&theta;</strong> es el ángulo formado entre los vectores <strong>ds</strong> y <strong>r&#770;</strong>.</li>
+            </ol>
+
+            <p class="formula_destacada">
+                dB = (&mu;<sub>0</sub> / 4&pi;) &middot; (I &middot; ds &times; r&#770;) / r² &nbsp;&nbsp;&rArr;&nbsp;&nbsp; B = (&mu;<sub>0</sub> &middot; I / 4&pi;) &int; (ds &times; r&#770;) / r²
+            </p>
+
+            <p class="nota_destacada">
+                <strong>Constante magnética:</strong> El término <strong>&mu;<sub>0</sub></strong> se denomina <strong>permeabilidad del espacio libre</strong> y su valor exacto en el Sistema Internacional es <strong>&mu;<sub>0</sub> = 4&pi; &times; 10<sup>-7</sup> T &middot; m / A</strong>.
+            </p>
+
+            <div class="caja_actividad">
+                <h3>Actividad Interactiva 6: Variables de la Ley de Biot-Savart</h3>
+                <p>Pega aquí el código <code>&lt;iframe&gt;</code> de tu actividad de <strong>Educaplay o Wordwall</strong> (Sugerencia: <em>Completar textos</em> o <em>Cuestionario</em> sobre de qué variables depende el campo magnético en Biot-Savart y el valor de &mu;<sub>0</sub>).</p>
+                <!-- PEGA AQUÍ EL IFRAME DE EDUCAPLAY O WORDWALL PARA EL TEMA 6 -->
             </div>
         </details>
 
