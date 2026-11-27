@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA: Fuerzas Magnéticas - Física II</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <p id="inicio"></p>
+
+    <div class="div_ppal">
+        
+        <p class="encabezado">
+         FUERZAS MAGNÉTICAS
+       </p>
+
+        <div class="caja_objetivo">
+            <h2>Propósito y Objetivo de Aprendizaje</h2>
+            <p class="acordion_p">
+                Analizar la naturaleza y comportamiento del <strong>campo magnético</strong>, comprendiendo cómo actúa sobre cargas eléctricas en movimiento y conductores con corriente, y aplicando sus leyes fundamentales (regla de la mano derecha, flujo magnético y Ley de Biot-Savart) para explicar el funcionamiento de dispositivos electromagnéticos como motores de corriente directa, ciclotrones y espectrómetros de masas.
+            </p>
+        </div>
+
+        <hr class="separador">
+
+        <!-- SECCIÓN 1: INTRODUCCIÓN -->
+        <details id="introduccion" open>
+            <summary class="acordion_1">1. Introducción a las Fuerzas Magnéticas e Imanes</summary>
+            
+            <p class="acordion_p">
+                Las fuerzas magnéticas están en el corazón de los motores eléctricos, cinescopios de televisión, hornos de microondas, altavoces (bocinas), impresoras y unidades lectoras de discos, entre muchos otros dispositivos esenciales en la ingeniería y la vida cotidiana.
+            </p>
+            <p class="acordion_p">
+                Aunque las fuerzas eléctricas y magnéticas poseen naturalezas distintas, ambas se modelan mediante el concepto de <strong>campo</strong>. A diferencia de la electrostática (donde una carga en reposo genera un campo eléctrico <strong>E</strong> que actúa sobre otra carga mediante <strong>F = qE</strong>), las interacciones magnéticas ocurren siempre en <strong>dos etapas fundamentales</strong>:
+            </p>
+            <ol class="lista_pasos">
+                <li><strong>Generación del campo:</strong> Una carga o conjunto de cargas en movimiento (es decir, una corriente eléctrica) produce un campo magnético <strong>B</strong> en el espacio circundante, además de su campo eléctrico.</li>
+                <li><strong>Respuesta al campo:</strong> Una segunda corriente o carga en movimiento responde a ese campo magnético, experimentando una fuerza magnética <strong>F</strong>.</li>
+            </ol>
+
+            <table class="tabla_datos">
+                <tr>
+                    <th>Fenómeno Magnético</th>
+                    <th>Descripción Física</th>
+                </tr>
+                <tr>
+                    <td><strong>Polos opuestos (Norte - Sur)</strong></td>
+                    <td>Se atraen mutuamente con fuerzas de igual magnitud y dirección opuesta.</td>
+                </tr>
+                <tr>
+                    <td><strong>Polos iguales (N - N o S - S)</strong></td>
+                    <td>Se repelen mutuamente.</td>
+                </tr>
+                <tr>
+                    <td><strong>Inseparabilidad de polos</strong></td>
+                    <td>Al romper un imán permanente en dos partes se obtienen dos imanes completos, cada uno con su polo norte y su polo sur; nunca existen polos magnéticos aislados.</td>
+                </tr>
+                <tr>
+                    <td><strong>Representación de líneas de campo</strong></td>
+                    <td>Entre polos paralelos y planos (como en un imán en forma de C) el campo es casi uniforme. Se usan <strong>puntos (&bull;)</strong> para indicar un campo que sale del plano del papel y <strong>cruces (&times;)</strong> para indicar un campo que entra al plano.</td>
+                </tr>
+            </table>
+
+            <div class="caja_actividad">
+                <h3>Simulador Interactivo PhET: Imanes y Campos Magnéticos</h3>
+                <p>Mueve la brújula y el imán en el simulador para observar cómo se comportan las líneas de campo magnético y los polos:</p>
+                <iframe src="https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_es.html"
+                        width="800"
+                        height="520"
+                        allowfullscreen>
+                </iframe>
+            </div>
+
+
+            <div class="caja_actividad">
+                <h3>Actividad Interactiva 1: Comprueba lo Aprendido</h3>
+                <p>Resuelve la siguiente actividad en Educaplay segun lo aprendido:</p>
+                <iframe src="AQUÍ_VA_EL_ENLACE_DE_TU_ACTIVIDAD_DE_EDUCAPLAY"
+                        width="800"
+                        height="500"
+                        frameborder="0"
+                        allowfullscreen="true"
+                        allow="fullscreen; autoplay;">
+                </iframe>
+            </div>
+        </details>
+
+        <!-- SECCIÓN 2: CAMPOS MAGNÉTICOS Y FUERZA SOBRE CARGAS -->
+        <details id="campos">
+            <summary class="acordion_2">2. Campos Magnéticos y Fuerza sobre Cargas en Movimiento</summary>
+            
+            <p class="acordion_p">
+                Cuando una partícula con carga eléctrica <strong>q</strong> se desplaza con una velocidad <strong>v</strong> dentro de un campo magnético <strong>B</strong>, experimenta una fuerza magnética dada por el producto vectorial:
+            </p>
+            <p class="formula_destacada">
+                F = q (v &times; B) &nbsp;&nbsp;|&nbsp;&nbsp; Magnitud: F = |q| &middot; v<sub>&perp;</sub> &middot; B = |q| &middot; v &middot; B &middot; sen(&phi;)
+            </p>
+            <p class="acordion_p">
+                Donde <strong>&phi;</strong> es el ángulo formado entre el vector velocidad y el vector campo magnético, y <strong>v<sub>&perp;</sub> = v &middot; sen(&phi;)</strong> es la componente de la velocidad perpendicular al campo. La dirección de la fuerza siempre es <strong>perpendicular al plano</strong> que contiene a los vectores <strong>v</strong> y <strong>B</strong>.
+            </p>
+
+            <table class="tabla_datos">
+                <tr>
+                    <th>Trayectoria respecto al Campo</th>
+                    <th>Ángulo (&phi;)</th>
+                    <th>Magnitud de la Fuerza Magnética</th>
+                </tr>
+                <tr>
+                    <td><strong>Movimiento paralelo</strong></td>
+                    <td>0° o 180°</td>
+                    <td><strong>F = 0</strong> (Una carga que se mueve paralela al campo no sufre desviación).</td>
+                </tr>
+                <tr>
+                    <td><strong>Movimiento oblicuo</strong></td>
+                    <td>0° &lt; &phi; &lt; 90°</td>
+                    <td><strong>F = |q| &middot; v &middot; B &middot; sen(&phi;)</strong> (Actúa únicamente la componente perpendicular de la velocidad).</td>
+                </tr>
+                <tr>
+                    <td><strong>Movimiento perpendicular</strong></td>
+                    <td>90°</td>
+                    <td><strong>F<sub>máx</sub> = |q| &middot; v &middot; B</strong> (Experimenta la fuerza magnética máxima posible).</td>
+                </tr>
+            </table>
+
+            <p class="nota_destacada">
+                <strong>Unidad en el Sistema Internacional:</strong> La magnitud del campo magnético <strong>B</strong> se mide en <strong>Tesla (T)</strong>, en honor a Nikola Tesla, donde <strong>1 T = 1 N / (A &middot; m)</strong>. Otra unidad común no perteneciente al SI es el Gauss (1 G = 10<sup>-4</sup> T).
+            </p>
+
+            <div class="caja_actividad">
+                <h3>Actividad Interactiva 2: Casos de Fuerza Magnética</h3>
+                <p>Pega aquí el código <code>&lt;iframe&gt;</code> de tu actividad de <strong>Wordwall o Educaplay</strong> (Sugerencia: <em>Ordenar por grupo</em> para clasificar cuándo la fuerza es cero, máxima o intermedia según el ángulo).</p>
+                <!-- PEGA AQUÍ EL IFRAME DE EDUCAPLAY O WORDWALL PARA EL TEMA 2 -->
+            </div>
+        </details>
+
+        <!-- SECCIÓN 3: REGLA DE LA MANO DERECHA Y MOVIMIENTO CIRCULAR -->
+        <details id="mano_derecha">
+            <summary class="acordion_1">3. Regla de la Mano Derecha y Trayectorias Circulares</summary>
+            
+            <p class="acordion_p">
+                Dado que la fuerza magnética proviene de un producto cruz (<strong>v &times; B</strong>), su sentido espacial se determina mediante la <strong>Regla de la Mano Derecha</strong> aplicada sobre una <strong>carga positiva</strong>:
+            </p>
+            <ol class="lista_pasos">
+                <li>Coloca mentalmente los vectores <strong>v</strong> y <strong>B</strong> unidos por sus orígenes en el plano.</li>
+                <li>Gira el vector velocidad <strong>v</strong> hacia el vector campo magnético <strong>B</strong> recorriendo el <strong>menor ángulo posible</strong> entre ellos.</li>
+                <li>Enrolle los dedos de tu <strong>mano derecha</strong> siguiendo ese mismo sentido de giro.</li>
+                <li>Tu <strong>dedo pulgar extendido</strong> señalará la dirección exacta en la que actúa la fuerza magnética <strong>F</strong>.</li>
+            </ol>
+
+            <p class="nota_destacada">
+                <strong>¿Qué sucede si la carga es negativa?</strong> Si la partícula tiene carga negativa (como un electrón), la dirección de la fuerza magnética es exactamente <strong>opuesta</strong> a la que indica tu pulgar derecho: <strong>F = (-q)(v &times; B)</strong>.
+            </p>
+
+            <p class="acordion_p">
+                <strong>Movimiento circular en un campo uniforme:</strong> Cuando una partícula cargada entra perpendicularmente en un campo magnético uniforme, la fuerza magnética tiene magnitud constante y siempre forma un ángulo recto (90°) con la velocidad. Esto significa que actúa como una <strong>fuerza centrípeta</strong> pura que cambia la dirección de la partícula sin alterar su rapidez, describiendo un círculo de radio <strong>R</strong>:
+            </p>
+            <p class="formula_destacada">
+                |q| &middot; v &middot; B = m &middot; (v² / R) &nbsp;&nbsp;&rArr;&nbsp;&nbsp; R = (m &middot; v) / (|q| &middot; B)
+            </p>
+
+            <div class="caja_actividad">
+                <h3>Actividad Interactiva 3: Dirección de Vectores y Trayectorias</h3>
+                <p>Pega aquí el código <code>&lt;iframe&gt;</code> de tu actividad de <strong>Educaplay o Wordwall</strong> (Sugerencia: <em>Cuestionario gamificado / Froggy Jumps</em> sobre sentido de giro y cargas positivas vs. negativas).</p>
+                <!-- PEGA AQUÍ EL IFRAME DE EDUCAPLAY O WORDWALL PARA EL TEMA 3 -->
+            </div>
+        </details>
+
+        <!-- SECCIÓN 4: FLUJO MAGNÉTICO, CONDUCTORES Y BIOT-SAVART -->
+        <details id="flujo">
+            <summary class="acordion_2">4. Flujo Magnético, Conductores con Corriente y Ley de Biot-Savart</summary>
+            
+            <p class="acordion_p">
+                El <strong>flujo magnético (&Phi;<sub>B</sub>)</strong> cuantifica el número de líneas de campo magnético que atraviesan un elemento de área <strong>dA</strong> formando un ángulo <strong>&phi;</strong> con la normal a la superficie. Su unidad en el SI es el <strong>Weber (1 Wb = 1 T &middot; m²)</strong>.
+            </p>
+            <p class="acordion_p">
+                Según la <strong>Ley de Gauss del magnetismo</strong>, el flujo magnético neto a través de cualquier superficie cerrada siempre es igual a cero (<strong>&oint; B &middot; dA = 0</strong>), lo que confirma que todas las líneas de campo magnético son cerradas y no existen monopolos magnéticos.
+            </p>
+
+            <table class="tabla_datos">
+                <tr>
+                    <th>Concepto / Ley</th>
+                    <th>Expresión Matemática</th>
+                    <th>Explicación Física</th>
+                </tr>
+                <tr>
+                    <td><strong>Flujo Magnético</strong></td>
+                    <td><strong>&Phi;<sub>B</sub> = &int; B &middot; cos(&phi;) dA</strong></td>
+                    <td>Depende de la componente del campo perpendicular a la superficie (B<sub>&perp;</sub>).</td>
+                </tr>
+                <tr>
+                    <td><strong>Fuerza sobre conductor recto</strong></td>
+                    <td><strong>F = I &middot; l &times; B</strong></td>
+                    <td>La fuerza sobre las cargas móviles (velocidad de deriva v<sub>d</sub>) se transmite a todo el alambre conductor de longitud <em>l</em>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Fuerza sobre conductor curvo</strong></td>
+                    <td><strong>F<sub>B</sub> = I &int; ds &times; B</strong></td>
+                    <td>Se integra el diferencial de fuerza <strong>dF<sub>B</sub> = I ds &times; B</strong> a lo largo de toda la trayectoria del conductor.</td>
+                </tr>
+                <tr>
+                    <td><strong>Momento dipolar magnético</strong></td>
+                    <td><strong>&mu; = I &middot; A</strong> &nbsp;(Bobina: <strong>&mu; = N &middot; I &middot; A</strong>)</td>
+                    <td>Mide la capacidad de giro magnético de una espira o bobina de <em>N</em> vueltas y área <em>A</em> (en A &middot; m²).</td>
+                </tr>
+                <tr>
+                    <td><strong>Par de torsión magnético</strong></td>
+                    <td><strong>&tau; = I &middot; A &times; B = &mu; &times; B</strong></td>
+                    <td>Torque o momento de torsión que hace rotar una espira cerrada (magnitud: <strong>&tau; = I &middot; A &middot; B &middot; sen(&theta;)</strong>).</td>
+                </tr>
+                <tr>
+                    <td><strong>Ley de Biot-Savart</strong></td>
+                    <td><strong>dB = (&mu;<sub>0</sub> / 4&pi;) &middot; (I ds &times; r&#770;) / r²</strong></td>
+                    <td>Permite calcular el campo magnético generado por un elemento de corriente <em>I ds</em> a una distancia <em>r</em>, donde <strong>&mu;<sub>0</sub> = 4&pi; &times; 10<sup>-7</sup> T&middot;m/A</strong> es la permeabilidad del espacio libre.</td>
+                </tr>
+            </table>
+
+            <div class="caja_actividad">
+                <h3>Actividad Interactiva 4: Ecuaciones y Leyes Fundamentales</h3>
+                <p>Pega aquí el código <code>&lt;iframe&gt;</code> de tu actividad de <strong>Educaplay o Wordwall</strong> (Sugerencia: <em>Une las parejas / Relacionar mosaicos</em> asociando cada fenómeno con su ecuación y unidad).</p>
+                <!-- PEGA AQUÍ EL IFRAME DE EDUCAPLAY O WORDWALL PARA EL TEMA 4 -->
+            </div>
+        </details>
+
+        <!-- SECCIÓN 5: APLICACIONES Y MOTOR DC -->
+        <details id="aplicaciones">
+            <summary class="acordion_1">5. Aplicaciones Tecnológicas y Motor de Corriente Directa</summary>
+            
+            <p class="acordion_p">
+                El control de partículas cargadas mediante campos eléctricos y magnéticos combinados, junto con el par de torsión sobre espiras de corriente, sustenta el funcionamiento de instrumentos científicos y máquinas eléctricas fundamentales:
+            </p>
+            <ul class="lista_viñetas">
+                <li><strong>Selector de velocidad:</strong> Utiliza campos eléctrico (<strong>E</strong>) y magnético (<strong>B</strong>) uniformes y perpendiculares entre sí. Cuando la fuerza eléctrica (<strong>F<sub>E</sub> = qE</strong>) equilibra exactamente a la fuerza magnética (<strong>F<sub>B</sub> = qvB</strong>), las partículas atraviesan el dispositivo sin desviarse con velocidad <strong>v = E / B</strong>.</li>
+                <li><strong>Ciclotrón:</strong> Acelerador de partículas que utiliza un campo magnético para curvar la trayectoria y un campo eléctrico alterno para incrementar su energía cinética en cada vuelta, permitiendo bombardear núcleos atómicos.</li>
+                <li><strong>Espectrómetro de masas:</strong> Acopla un selector de velocidad con una cámara de campo magnético <strong>B<sub>0</sub></strong>. Al medir el radio de impacto <strong>r</strong> en una película fotográfica o detector, determina la relación masa-carga mediante <strong>m / q = (r &middot; B<sub>0</sub> &middot; B) / E</strong>.</li>
+                <li><strong>Motor de corriente directa (DC):</strong> Convierte energía eléctrica en energía mecánica rotacional continua mediante el par de torsión ejercido sobre un rotor bobinado.</li>
+            </ul>
+
+            <div class="caja_imagen">
+                <img src="motor_de_corriente_directa.png" alt="Esquema limpio del motor de corriente directa" class="img_motor">
+                <p class="pie_imagen">Esquema del Motor de Corriente Directa: observa la interacción entre el campo magnético (B), la corriente (I), el momento dipolar (&mu;) y el par de torsión (&tau;).</p>
+            </div>
+
+          
+
+            <div class="caja_actividad">
+                <h3>Actividad Interactiva 5: Partes del Motor DC y Aplicaciones</h3>
+                <iframe style="max-width:100%" src="https://wordwall.net/es/embed/7ded740d5bcf4d05ba9579f2408c6324?themeId=62&templateId=22&fontStackId=0" width="500" height="380" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </details>
+
+        <p class="menu"><a href="#inicio">Volver arriba</a></p>
+        <hr class="separador">
+
+        <p class="pie">
+            © Todos los derechos reservados<br>
+            Universidad Pedagógica y Tecnológica de Colombia (UPTC)<br>
+            Licenciatura en Tecnología - Física II<br>
+            2026<br>
+            Realizado por Diana Ballesteros
+        </p>
+
+    </div>
+
+</body>
+</html>
