@@ -31,6 +31,21 @@ body {
     margin-top: 0;
 }
 
+.contenedor_imagen {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.img_tema {
+    width: 340px;
+    max-width: 90%;
+    background-color: #FFFFFF;
+    padding: 12px;
+    border-radius: 20px;
+    border: 2px solid #552878;
+    box-shadow: 6px 8px 14px rgba(22, 41, 74, 0.25);
+}
+
 /* Caja de objetivo de aprendizaje */
 .caja_objetivo {
     background-color: #FAF07D;
